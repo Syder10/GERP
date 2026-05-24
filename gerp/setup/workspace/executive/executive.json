@@ -1,0 +1,170 @@
+{
+  "name": "Executive",
+  "module": "Setup",
+  "label": "Executive / Management",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Company",
+      "type": "doctype",
+      "link_to": "Company",
+      "color": "#2c3e50"
+    },
+    {
+      "label": "Dashboard",
+      "type": "page",
+      "link_to": "dashboard",
+      "color": "#3498db"
+    }
+  ],
+  "links": [
+    {
+      "label": "Organization",
+      "type": "Card Break"
+    },
+    {
+      "label": "Company",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Company"
+    },
+    {
+      "label": "Department",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Department"
+    },
+    {
+      "label": "Branch",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Branch"
+    },
+    {
+      "label": "Designation",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Designation"
+    },
+    {
+      "label": "Employee",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee"
+    },
+    {
+      "label": "Financial Overview",
+      "type": "Card Break"
+    },
+    {
+      "label": "General Ledger",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "General Ledger"
+    },
+    {
+      "label": "Profit and Loss Statement",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Profit and Loss Statement"
+    },
+    {
+      "label": "Balance Sheet",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Balance Sheet"
+    },
+    {
+      "label": "Accounts Receivable",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Accounts Receivable"
+    },
+    {
+      "label": "Accounts Payable",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Accounts Payable"
+    },
+    {
+      "label": "Operations Overview",
+      "type": "Card Break"
+    },
+    {
+      "label": "Sales Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Sales Analytics"
+    },
+    {
+      "label": "Purchase Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Purchase Analytics"
+    },
+    {
+      "label": "Stock Balance",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Stock Balance"
+    },
+    {
+      "label": "Production Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Production Analytics"
+    },
+    {
+      "label": "HR Overview",
+      "type": "Card Break"
+    },
+    {
+      "label": "Employee Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Employee Analytics"
+    },
+    {
+      "label": "Monthly Attendance Sheet",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Monthly Attendance Sheet"
+    },
+    {
+      "label": "Salary Register",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Salary Register"
+    },
+    {
+      "label": "Settings & Administration",
+      "type": "Card Break"
+    },
+    {
+      "label": "User",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "User"
+    },
+    {
+      "label": "Role",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Role"
+    },
+    {
+      "label": "Workflow",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Workflow"
+    },
+    {
+      "label": "Email Digest",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Email Digest"
+    }
+  ]
+}

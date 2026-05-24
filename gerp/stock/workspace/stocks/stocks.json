@@ -1,0 +1,52 @@
+{
+  "name": "Stocks",
+  "module": "Stock",
+  "label": "Stocks",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Stock Entry",
+      "type": "doctype",
+      "link_to": "Stock Entry",
+      "color": "#9b59b6"
+    },
+    {
+      "label": "Delivery Note",
+      "type": "doctype",
+      "link_to": "Delivery Note",
+      "color": "#9b59b6"
+    }
+  ],
+  "links": [
+    {
+      "label": "Inventory",
+      "type": "Card Break"
+    },
+    {
+      "label": "Item",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Item"
+    },
+    {
+      "label": "Stock Entry",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Stock Entry"
+    },
+    {
+      "label": "Delivery Note",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Delivery Note"
+    },
+    {
+      "label": "Purchase Receipt",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Purchase Receipt"
+    }
+  ]
+}

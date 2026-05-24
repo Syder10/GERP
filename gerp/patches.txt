@@ -1,0 +1,2 @@
+# GERP Patches
+# Format: gerp.patches.module.patch_name

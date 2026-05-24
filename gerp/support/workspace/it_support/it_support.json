@@ -1,0 +1,102 @@
+{
+  "name": "IT Support",
+  "module": "Support",
+  "label": "IT Support",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Issue",
+      "type": "doctype",
+      "link_to": "Issue",
+      "color": "#e74c3c"
+    },
+    {
+      "label": "Asset",
+      "type": "doctype",
+      "link_to": "Asset",
+      "color": "#34495e"
+    }
+  ],
+  "links": [
+    {
+      "label": "Issue Tracking",
+      "type": "Card Break"
+    },
+    {
+      "label": "Issue",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Issue"
+    },
+    {
+      "label": "Issue Type",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Issue Type"
+    },
+    {
+      "label": "Issue Priority",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Issue Priority"
+    },
+    {
+      "label": "Service Level Agreement",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Service Level Agreement"
+    },
+    {
+      "label": "Asset Management",
+      "type": "Card Break"
+    },
+    {
+      "label": "Asset",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Asset"
+    },
+    {
+      "label": "Asset Category",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Asset Category"
+    },
+    {
+      "label": "Asset Movement",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Asset Movement"
+    },
+    {
+      "label": "Asset Maintenance",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Asset Maintenance"
+    },
+    {
+      "label": "Maintenance",
+      "type": "Card Break"
+    },
+    {
+      "label": "Maintenance Schedule",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Maintenance Schedule"
+    },
+    {
+      "label": "Maintenance Visit",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Maintenance Visit"
+    },
+    {
+      "label": "Warranty Claim",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Warranty Claim"
+    }
+  ]
+}

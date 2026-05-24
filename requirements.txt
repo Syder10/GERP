@@ -1,0 +1,2 @@
+# GERP requires frappe, erpnext, and hrms to be installed on the bench
+# No additional pip dependencies needed at this stage

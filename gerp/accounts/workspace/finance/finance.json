@@ -1,0 +1,138 @@
+{
+  "name": "Finance",
+  "module": "Accounts",
+  "label": "Finance",
+  "category": "",
+  "is_default": 0,
+  "for_user": "",
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Sales Invoice",
+      "type": "doctype",
+      "link_to": "Sales Invoice",
+      "color": "#3498db"
+    },
+    {
+      "label": "Purchase Invoice",
+      "type": "doctype",
+      "link_to": "Purchase Invoice",
+      "color": "#e74c3c"
+    },
+    {
+      "label": "Payment Entry",
+      "type": "doctype",
+      "link_to": "Payment Entry",
+      "color": "#2ecc71"
+    },
+    {
+      "label": "Journal Entry",
+      "type": "doctype",
+      "link_to": "Journal Entry",
+      "color": "#f39c12"
+    }
+  ],
+  "links": [
+    {
+      "label": "Accounting",
+      "type": "Card Break"
+    },
+    {
+      "label": "Chart of Accounts",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Account"
+    },
+    {
+      "label": "General Ledger",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "General Ledger",
+      "dependencies": "GL Entry"
+    },
+    {
+      "label": "Journal Entry",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Journal Entry"
+    },
+    {
+      "label": "Payment Entry",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Payment Entry"
+    },
+    {
+      "label": "Sales & Revenue",
+      "type": "Card Break"
+    },
+    {
+      "label": "Sales Invoice",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Sales Invoice"
+    },
+    {
+      "label": "Sales Order",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Sales Order"
+    },
+    {
+      "label": "Accounts Receivable",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Accounts Receivable"
+    },
+    {
+      "label": "Purchasing & Expenses",
+      "type": "Card Break"
+    },
+    {
+      "label": "Purchase Invoice",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Purchase Invoice"
+    },
+    {
+      "label": "Purchase Order",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Purchase Order"
+    },
+    {
+      "label": "Accounts Payable",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Accounts Payable"
+    },
+    {
+      "label": "Taxes & Budgets",
+      "type": "Card Break"
+    },
+    {
+      "label": "Tax Rule",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Tax Rule"
+    },
+    {
+      "label": "Budget",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Budget"
+    },
+    {
+      "label": "Cost Center",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Cost Center"
+    },
+    {
+      "label": "Period Closing Voucher",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Period Closing Voucher"
+    }
+  ]
+}

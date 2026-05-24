@@ -1,0 +1,124 @@
+{
+  "name": "Sales",
+  "module": "Selling",
+  "label": "Sales",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Sales Order",
+      "type": "doctype",
+      "link_to": "Sales Order",
+      "color": "#e74c3c"
+    },
+    {
+      "label": "Quotation",
+      "type": "doctype",
+      "link_to": "Quotation",
+      "color": "#3498db"
+    },
+    {
+      "label": "Customer",
+      "type": "doctype",
+      "link_to": "Customer",
+      "color": "#2ecc71"
+    }
+  ],
+  "links": [
+    {
+      "label": "Sales Pipeline",
+      "type": "Card Break"
+    },
+    {
+      "label": "Lead",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Lead"
+    },
+    {
+      "label": "Opportunity",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Opportunity"
+    },
+    {
+      "label": "Quotation",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Quotation"
+    },
+    {
+      "label": "Sales Order",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Sales Order"
+    },
+    {
+      "label": "Delivery & Invoicing",
+      "type": "Card Break"
+    },
+    {
+      "label": "Delivery Note",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Delivery Note"
+    },
+    {
+      "label": "Sales Invoice",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Sales Invoice"
+    },
+    {
+      "label": "Payment Entry",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Payment Entry"
+    },
+    {
+      "label": "Customers",
+      "type": "Card Break"
+    },
+    {
+      "label": "Customer",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Customer"
+    },
+    {
+      "label": "Customer Group",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Customer Group"
+    },
+    {
+      "label": "Territory",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Territory"
+    },
+    {
+      "label": "Sales Person",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Sales Person"
+    },
+    {
+      "label": "Reports",
+      "type": "Card Break"
+    },
+    {
+      "label": "Sales Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Sales Analytics"
+    },
+    {
+      "label": "Sales Order Analysis",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Sales Order Analysis"
+    }
+  ]
+}

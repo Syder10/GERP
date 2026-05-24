@@ -1,0 +1,78 @@
+{
+  "name": "Projects",
+  "module": "Projects",
+  "label": "Projects",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Project",
+      "type": "doctype",
+      "link_to": "Project",
+      "color": "#f39c12"
+    },
+    {
+      "label": "Task",
+      "type": "doctype",
+      "link_to": "Task",
+      "color": "#3498db"
+    }
+  ],
+  "links": [
+    {
+      "label": "Project Management",
+      "type": "Card Break"
+    },
+    {
+      "label": "Project",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Project"
+    },
+    {
+      "label": "Task",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Task"
+    },
+    {
+      "label": "Project Template",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Project Template"
+    },
+    {
+      "label": "Time Tracking",
+      "type": "Card Break"
+    },
+    {
+      "label": "Timesheet",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Timesheet"
+    },
+    {
+      "label": "Activity Type",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Activity Type"
+    },
+    {
+      "label": "Reports",
+      "type": "Card Break"
+    },
+    {
+      "label": "Daily Timesheet Summary",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Daily Timesheet Summary"
+    },
+    {
+      "label": "Project Profitability",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Project Profitability"
+    }
+  ]
+}

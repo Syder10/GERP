@@ -1,0 +1,40 @@
+{
+  "name": "Quality Control",
+  "module": "Manufacturing",
+  "label": "Quality Control",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Quality Inspection",
+      "type": "doctype",
+      "link_to": "Quality Inspection",
+      "color": "#3498db"
+    }
+  ],
+  "links": [
+    {
+      "label": "Quality",
+      "type": "Card Break"
+    },
+    {
+      "label": "Quality Inspection",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Quality Inspection"
+    },
+    {
+      "label": "Quality Inspection Template",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Quality Inspection Template"
+    },
+    {
+      "label": "Quality Review",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Quality Review"
+    }
+  ]
+}

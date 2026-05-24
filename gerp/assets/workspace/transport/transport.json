@@ -1,0 +1,50 @@
+{
+  "name": "Transport",
+  "module": "Assets",
+  "label": "Transport Dept",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Vehicle",
+      "type": "doctype",
+      "link_to": "Vehicle",
+      "color": "#00bcd4"
+    },
+    {
+      "label": "Vehicle Log",
+      "type": "doctype",
+      "link_to": "Vehicle Log",
+      "color": "#00bcd4"
+    }
+  ],
+  "links": [
+    {
+      "label": "Fleet Management",
+      "type": "Card Break"
+    },
+    {
+      "label": "Vehicle",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Vehicle"
+    },
+    {
+      "label": "Vehicle Log",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Vehicle Log"
+    },
+    {
+      "label": "Maintenance",
+      "type": "Card Break"
+    },
+    {
+      "label": "Maintenance Schedule",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Maintenance Schedule"
+    }
+  ]
+}

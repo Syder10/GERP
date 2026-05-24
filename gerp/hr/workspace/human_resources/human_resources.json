@@ -1,0 +1,198 @@
+{
+  "name": "Human Resources",
+  "module": "HR",
+  "label": "Human Resources",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Employee",
+      "type": "doctype",
+      "link_to": "Employee",
+      "color": "#16a085"
+    },
+    {
+      "label": "Leave Application",
+      "type": "doctype",
+      "link_to": "Leave Application",
+      "color": "#2980b9"
+    },
+    {
+      "label": "Attendance",
+      "type": "doctype",
+      "link_to": "Attendance",
+      "color": "#e67e22"
+    }
+  ],
+  "links": [
+    {
+      "label": "Employee",
+      "type": "Card Break"
+    },
+    {
+      "label": "Employee",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee"
+    },
+    {
+      "label": "Employee Group",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee Group"
+    },
+    {
+      "label": "Employee Grade",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee Grade"
+    },
+    {
+      "label": "Employee Onboarding",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee Onboarding"
+    },
+    {
+      "label": "Employee Separation",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee Separation"
+    },
+    {
+      "label": "Leaves & Attendance",
+      "type": "Card Break"
+    },
+    {
+      "label": "Leave Application",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Leave Application"
+    },
+    {
+      "label": "Leave Allocation",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Leave Allocation"
+    },
+    {
+      "label": "Attendance",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Attendance"
+    },
+    {
+      "label": "Attendance Request",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Attendance Request"
+    },
+    {
+      "label": "Employee Checkin",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee Checkin"
+    },
+    {
+      "label": "Shift Assignment",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Shift Assignment"
+    },
+    {
+      "label": "Recruitment",
+      "type": "Card Break"
+    },
+    {
+      "label": "Job Opening",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Job Opening"
+    },
+    {
+      "label": "Job Applicant",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Job Applicant"
+    },
+    {
+      "label": "Job Offer",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Job Offer"
+    },
+    {
+      "label": "Interview",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Interview"
+    },
+    {
+      "label": "Payroll",
+      "type": "Card Break"
+    },
+    {
+      "label": "Salary Structure",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Salary Structure"
+    },
+    {
+      "label": "Salary Slip",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Salary Slip"
+    },
+    {
+      "label": "Payroll Entry",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Payroll Entry"
+    },
+    {
+      "label": "Expense Claims & Travel",
+      "type": "Card Break"
+    },
+    {
+      "label": "Expense Claim",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Expense Claim"
+    },
+    {
+      "label": "Travel Request",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Travel Request"
+    },
+    {
+      "label": "Employee Advance",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Employee Advance"
+    },
+    {
+      "label": "Reports",
+      "type": "Card Break"
+    },
+    {
+      "label": "Monthly Attendance Sheet",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Monthly Attendance Sheet"
+    },
+    {
+      "label": "Employee Leave Balance",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Employee Leave Balance"
+    },
+    {
+      "label": "Recruitment Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Recruitment Analytics"
+    }
+  ]
+}

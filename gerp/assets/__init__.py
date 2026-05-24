@@ -1,0 +1,1 @@
+# GERP assets module

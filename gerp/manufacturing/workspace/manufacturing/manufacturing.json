@@ -1,0 +1,118 @@
+{
+  "name": "Manufacturing",
+  "module": "Manufacturing",
+  "label": "Manufacturing",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Work Order",
+      "type": "doctype",
+      "link_to": "Work Order",
+      "color": "#9b59b6"
+    },
+    {
+      "label": "BOM",
+      "type": "doctype",
+      "link_to": "BOM",
+      "color": "#e67e22"
+    }
+  ],
+  "links": [
+    {
+      "label": "Production",
+      "type": "Card Break"
+    },
+    {
+      "label": "Work Order",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Work Order"
+    },
+    {
+      "label": "Production Plan",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Production Plan"
+    },
+    {
+      "label": "Job Card",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Job Card"
+    },
+    {
+      "label": "Stock Entry",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Stock Entry"
+    },
+    {
+      "label": "Bill of Materials",
+      "type": "Card Break"
+    },
+    {
+      "label": "BOM",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "BOM"
+    },
+    {
+      "label": "BOM Update Tool",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "BOM Update Tool"
+    },
+    {
+      "label": "Item",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Item"
+    },
+    {
+      "label": "Masters",
+      "type": "Card Break"
+    },
+    {
+      "label": "Workstation",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Workstation"
+    },
+    {
+      "label": "Operation",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Operation"
+    },
+    {
+      "label": "Routing",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Routing"
+    },
+    {
+      "label": "Material Request",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Material Request"
+    },
+    {
+      "label": "Reports",
+      "type": "Card Break"
+    },
+    {
+      "label": "Production Analytics",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "Production Analytics"
+    },
+    {
+      "label": "BOM Search",
+      "type": "Link",
+      "link_type": "report",
+      "link_to": "BOM Search"
+    }
+  ]
+}

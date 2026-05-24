@@ -1,0 +1,13 @@
+Accounts
+Stock
+Buying
+Selling
+Manufacturing
+CRM
+Projects
+Assets
+Support
+Setup
+HR
+Payroll
+Shared

@@ -1,0 +1,122 @@
+{
+  "name": "Shared",
+  "module": "Shared",
+  "label": "Shared",
+  "category": "",
+  "is_default": 0,
+  "charts": [],
+  "shortcuts": [
+    {
+      "label": "Material Request",
+      "type": "doctype",
+      "link_to": "Material Request",
+      "color": "#8e44ad"
+    },
+    {
+      "label": "Notification Log",
+      "type": "doctype",
+      "link_to": "Notification Log",
+      "color": "#e74c3c"
+    }
+  ],
+  "links": [
+    {
+      "label": "Material Request",
+      "type": "Card Break",
+      "description": "Cross-department material requisition — accessible by all departments"
+    },
+    {
+      "label": "Material Request",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Material Request"
+    },
+    {
+      "label": "Item",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Item"
+    },
+    {
+      "label": "Warehouse",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Warehouse"
+    },
+    {
+      "label": "Notifications",
+      "type": "Card Break",
+      "description": "System-wide notification management"
+    },
+    {
+      "label": "Notification",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Notification"
+    },
+    {
+      "label": "Notification Log",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Notification Log"
+    },
+    {
+      "label": "Notification Settings",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Notification Settings"
+    },
+    {
+      "label": "Email",
+      "type": "Card Break",
+      "description": "Shared email templates and communication management"
+    },
+    {
+      "label": "Email Template",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Email Template"
+    },
+    {
+      "label": "Email Account",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Email Account"
+    },
+    {
+      "label": "Email Digest",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Email Digest"
+    },
+    {
+      "label": "Communication",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Communication"
+    },
+    {
+      "label": "Workflows",
+      "type": "Card Break",
+      "description": "Global workflow configuration (to be customized)"
+    },
+    {
+      "label": "Workflow",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Workflow"
+    },
+    {
+      "label": "Workflow State",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Workflow State"
+    },
+    {
+      "label": "Workflow Action Master",
+      "type": "Link",
+      "link_type": "doctype",
+      "link_to": "Workflow Action Master"
+    }
+  ]
+}

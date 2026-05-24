@@ -1,0 +1,60 @@
+/* GERP Department Theme Colors */
+:root {
+    --dept-Production: #2ecc71;
+    --dept-QualityControl: #3498db;
+    --dept-HR: #e74c3c;
+    --dept-Buying: #f1c40f;
+    --dept-Stocks: #9b59b6;
+    --dept-Sales: #e67e22;
+    --dept-Accounts: #808080;
+    --dept-Transport: #00bcd4;
+    --dept-Management: #3f51b5;
+}
+
+/* Dynamic Body Themes for Top Navbar and Primary Buttons */
+body.theme-dept-Production .navbar { border-top: 4px solid var(--dept-Production) !important; }
+body.theme-dept-Production .btn-primary { background-color: var(--dept-Production) !important; border-color: var(--dept-Production) !important; }
+body.theme-dept-Production .avatar-frame { border: 2px solid var(--dept-Production) !important; }
+
+body.theme-dept-QualityControl .navbar { border-top: 4px solid var(--dept-QualityControl) !important; }
+body.theme-dept-QualityControl .btn-primary { background-color: var(--dept-QualityControl) !important; border-color: var(--dept-QualityControl) !important; }
+body.theme-dept-QualityControl .avatar-frame { border: 2px solid var(--dept-QualityControl) !important; }
+
+body.theme-dept-HR .navbar { border-top: 4px solid var(--dept-HR) !important; }
+body.theme-dept-HR .btn-primary { background-color: var(--dept-HR) !important; border-color: var(--dept-HR) !important; }
+body.theme-dept-HR .avatar-frame { border: 2px solid var(--dept-HR) !important; }
+
+body.theme-dept-Buying .navbar { border-top: 4px solid var(--dept-Buying) !important; }
+body.theme-dept-Buying .btn-primary { background-color: var(--dept-Buying) !important; border-color: var(--dept-Buying) !important; color: #333 !important; }
+body.theme-dept-Buying .avatar-frame { border: 2px solid var(--dept-Buying) !important; }
+
+body.theme-dept-Stocks .navbar { border-top: 4px solid var(--dept-Stocks) !important; }
+body.theme-dept-Stocks .btn-primary { background-color: var(--dept-Stocks) !important; border-color: var(--dept-Stocks) !important; }
+body.theme-dept-Stocks .avatar-frame { border: 2px solid var(--dept-Stocks) !important; }
+
+body.theme-dept-Sales .navbar { border-top: 4px solid var(--dept-Sales) !important; }
+body.theme-dept-Sales .btn-primary { background-color: var(--dept-Sales) !important; border-color: var(--dept-Sales) !important; }
+body.theme-dept-Sales .avatar-frame { border: 2px solid var(--dept-Sales) !important; }
+
+body.theme-dept-Accounts .navbar { border-top: 4px solid var(--dept-Accounts) !important; }
+body.theme-dept-Accounts .btn-primary { background-color: var(--dept-Accounts) !important; border-color: var(--dept-Accounts) !important; }
+body.theme-dept-Accounts .avatar-frame { border: 2px solid var(--dept-Accounts) !important; }
+
+body.theme-dept-Transport .navbar { border-top: 4px solid var(--dept-Transport) !important; }
+body.theme-dept-Transport .btn-primary { background-color: var(--dept-Transport) !important; border-color: var(--dept-Transport) !important; }
+body.theme-dept-Transport .avatar-frame { border: 2px solid var(--dept-Transport) !important; }
+
+body.theme-dept-Management .navbar { border-top: 4px solid var(--dept-Management) !important; }
+body.theme-dept-Management .btn-primary { background-color: var(--dept-Management) !important; border-color: var(--dept-Management) !important; }
+body.theme-dept-Management .avatar-frame { border: 2px solid var(--dept-Management) !important; }
+
+/* Dynamic Badge Colors for Document List Views */
+.badge-dept-Production { background-color: var(--dept-Production) !important; color: white !important; }
+.badge-dept-QualityControl { background-color: var(--dept-QualityControl) !important; color: white !important; }
+.badge-dept-HR { background-color: var(--dept-HR) !important; color: white !important; }
+.badge-dept-Buying { background-color: var(--dept-Buying) !important; color: #333 !important; }
+.badge-dept-Stocks { background-color: var(--dept-Stocks) !important; color: white !important; }
+.badge-dept-Sales { background-color: var(--dept-Sales) !important; color: white !important; }
+.badge-dept-Accounts { background-color: var(--dept-Accounts) !important; color: white !important; }
+.badge-dept-Transport { background-color: var(--dept-Transport) !important; color: white !important; }
+.badge-dept-Management { background-color: var(--dept-Management) !important; color: white !important; }

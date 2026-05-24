@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include gerp *.css
+recursive-include gerp *.csv
+recursive-include gerp *.html
+recursive-include gerp *.ico
+recursive-include gerp *.js
+recursive-include gerp *.json
+recursive-include gerp *.md
+recursive-include gerp *.png
+recursive-include gerp *.py
+recursive-include gerp *.svg
+recursive-include gerp *.txt
+recursive-exclude gerp *.pyc
